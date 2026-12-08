@@ -35,7 +35,7 @@
       "biome lint --no-errors-on-unmatched"
     ]
   },
-  "packageManager": "bun@1.1.16",
+  "packageManager": "bun@1.4.5",
   "workspaces": [
     "apps/*",
     "packages/*",
